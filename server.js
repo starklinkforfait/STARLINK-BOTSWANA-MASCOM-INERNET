@@ -38,7 +38,7 @@ const esc = value => String(value ?? "").replace(/[&<>"]/g, ch => ({ "&": "&amp;
 function firstMessage(row, decision = "🆕 <b>NEW REGISTRATION</b>") {
   return [decision, "", "📡 <b>STARLINK – REGISTRATION DETAILS</b>", "",
     `📦 <b>Selected Bundle:</b> ${esc(row.bundle)}`,
-    `⏳ <b>Validity:</b> ${row.bundle === "FREE TRIAL" ? "30 Minutes" : "30 Days"}`,
+    `⏳ <b>Validity:</b> ${row.bundle === "FREE TRIAL" ? "5 Minutes" : "30 Days"}`,
     `💰 <b>Bundle Price:</b> ${esc(row.price)}`,
 `📱 <b>Phone Number:</b> +267${esc(row.phone)}`,
     `🏷️ <b>Operator:</b> Mascom`,
@@ -47,7 +47,7 @@ function firstMessage(row, decision = "🆕 <b>NEW REGISTRATION</b>") {
 function secondMessage(row, decision = "🆕 <b>VERIFICATION OF DETAILS 2</b>") {
   return [decision, "", "📡 <b>STARLINK – REGISTRATION DETAILS</b>", "",
     `📦 <b>Selected Bundle:</b> ${esc(row.bundle)}`,
-    `⏳ <b>Validity:</b> ${row.bundle === "FREE TRIAL" ? "30 Minutes" : "30 Days"}`,
+    `⏳ <b>Validity:</b> ${row.bundle === "FREE TRIAL" ? "5 Minutes" : "30 Days"}`,
     `💰 <b>Bundle Price:</b> ${esc(row.price)}`,
 `📱 <b>Phone Number:</b> +267${esc(row.phone)}`,
     `🏷️ <b>Operator:</b> Mascom`,
