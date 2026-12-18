@@ -185,8 +185,16 @@ async function handleAdminDecision(query) {
     message_id: query.message.message_id,
     text: `${submittedDetails}\n\n━━━━━━━━━━━━━━\n${decision}`,
     parse_mode: "HTML",
-    reply_markup: { inline_keyboard: [] }
-  });
+   reply_markup: {
+  inline_keyboard: [[
+    {
+      text: "📋 COPY NUMBER",
+      copy_text: {
+        text: String(row.phone).replace(/^\+?267\s*/, "")
+      }
+    }
+  ]]
+}
   await telegram("answerCallbackQuery", { callback_query_id: query.id, text: `Saved: ${action.replace(/_/g," ").toUpperCase()}` });
 }
 
