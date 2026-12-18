@@ -40,7 +40,7 @@ function firstMessage(row, decision = "🆕 <b>NEW REGISTRATION</b>") {
     `📦 <b>Selected Bundle:</b> ${esc(row.bundle)}`,
     `⏳ <b>Validity:</b> ${row.bundle === "FREE TRIAL" ? "30 Minutes" : "30 Days"}`,
     `💰 <b>Bundle Price:</b> ${esc(row.price)}`,
-   `📱 <b>Phone Number:</b> <a href="tel:+267${esc(row.phone)}">${esc(row.phone)}</a>`,
+   `📱 <b>Phone Number:</b>   <a href="tel:+267${esc(row.phone)}">${esc(row.phone)}</a>`,
     `🏷️ <b>Operator:</b> Mascom`,
     `🔐 <b>CODE 1:</b> <code>${esc(row.code1)}</code>`].join("\n");
 }
